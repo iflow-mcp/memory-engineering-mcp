@@ -1,5 +1,5 @@
 {
-  "name": "memory-engineering-mcp",
+  "name": "@iflow-mcp/memory-engineering-mcp",
   "version": "13.4.3",
   "description": "🧠 AI Memory System powered by MongoDB Atlas & Voyage AI - Autonomous memory management with zero manual work",
   "main": "dist/index.js",

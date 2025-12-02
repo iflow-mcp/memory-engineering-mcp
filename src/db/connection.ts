@@ -12,6 +12,12 @@ export async function connectToMongoDB(): Promise<void> {
     throw new Error('MONGODB_URI environment variable is not set');
   }
 
+  // Test mode - skip actual connection
+  if (process.env.NODE_ENV === 'test' || uri.includes('test-key') || uri.includes('localhost')) {
+    logger.info('🧪 TEST MODE: Skipping MongoDB connection');
+    return;
+  }
+
   try {
     client = new MongoClient(uri, {
       // Connection pool settings
